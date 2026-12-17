@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Privacy policy | Gang World Backup Manager</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body><div class="frame">
+<header><a class="brand" href="index.html"><img src="curbflare.png" width="1536" height="1024" alt="Curbflare Games"><span>Gang World<br>Backup Manager</span></a><nav aria-label="Main"><a href="index.html">Overview</a><a href="privacy.html" aria-current="page">Privacy policy</a></nav></header>
+<main>
+<article>
+<span class="tag">Gang World Backup Manager</span>
+<h1>Privacy policy</h1>
+<p class="intro">This policy covers the Curbflare Games backup utility and these information pages. It describes how the utility handles Google Drive data and copies of game files.</p>
+<h2>Google account access</h2>
+<p>The studio operator signs in through Google. The app uses the drive.file permission to access files it creates or that the operator specifically opens with it. It reads file names, folder locations, sizes and contents to find, verify and restore backups. The manager does not request full access to the operator’s Drive.</p>
+<h2>What the manager backs up</h2>
+<p>The Mac sends encrypted copies of development files, artwork and saved game data to the operator’s Google Drive. Saved records may include account identifiers, character progress, inventory and in-game transaction history. The purpose is recovery after loss, corruption or an unwanted change.</p>
+<h2>Storage and security</h2>
+<p>The manager uses restic to encrypt backup contents locally and rclone to transfer them. Google provides storage and can see transfer metadata such as object sizes and timestamps. The Mac stores authorization credentials, the recovery key and backup status in a local folder restricted to the operator’s account. Restoring files creates a readable local copy.</p>
+<h2>Sharing and limited use</h2>
+<p>The utility uses Google data only to manage the operator’s backups. It does not sell Google user data, use it for advertising or train AI models on it. The utility’s use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+<h2>Retention, deletion and revocation</h2>
+<p>Snapshots remain until the operator removes them. The operator can stop scheduled backups and remove stored snapshots using the backup tools. Deleting individual files inside an encrypted repository may damage other snapshots.</p>
+<p>The operator can <a href="https://myaccount.google.com/connections">revoke Google access</a> at any time. Revocation stops new access and leaves existing backups in Drive. Local copies and credentials must be removed separately.</p>
+<h2>Contact and requests</h2>
+<p>For questions or deletion requests, contact the developer using the support address shown on the Google consent screen. Include only the information needed to locate the record. Never send a password or recovery key.</p>
+<p>These pages contain no sign-in form, advertising scripts or analytics trackers.</p>
+</article></main>
+<footer><span>Curbflare Games &nbsp; / &nbsp; Gang World Backup Manager</span><a href="privacy.html">Privacy policy</a></footer>
+</div></body></html>
